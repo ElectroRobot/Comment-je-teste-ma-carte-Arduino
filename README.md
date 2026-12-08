@@ -1,4 +1,4 @@
-# La loi d'Ohm - Rhéostat électrique
+# Comment je teste ma carte Arduino ?
 
 Ce repository enregistre l'ensemble des projets créés sous Arduino IDE pour l'activité : Comment je teste ma carte Arduino ?
 Plus de détails, vous pouvez vous faire référence à : <a href="https://electro-robot.com/les-activites/comment-tester-ma-carte-arduino" rel="dofollow">Comment je teste ma carte Arduino ?</a>
